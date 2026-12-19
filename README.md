@@ -5,9 +5,12 @@ This project examines how solid-waste management, urban drainage, climate risk, 
 ## Project files
 
 - [`HTE_Project-ENV462.pdf`](HTE_Project-ENV462.pdf) — the project report, including its background, HTE analysis, proposed Drain–Waste Handshake intervention, and references.
-- [`HTE_network_khi.ipynb`](HTE_network_khi.ipynb) — an exploratory Jupyter notebook for constructing and visualizing baseline and intervention networks, comparing network centrality measures, and illustrating selected system relationships and scenarios.
+- [`HTE_network_khi.ipynb`](HTE_network_khi.ipynb) — the qualitative HTE network analysis: baseline and intervention networks, centrality comparisons, interaction matrices, and illustrative trends.
+- [`MESSAGEix_Phase_1_Landfill_and_Carbon_Tax.ipynb`](MESSAGEix_Phase_1_Landfill_and_Carbon_Tax.ipynb) — compares open dumping with sanitary landfilling under a methane-emissions tax.
+- [`MESSAGEix_Phase_2_Flood_Risk_and_HTE.ipynb`](MESSAGEix_Phase_2_Flood_Risk_and_HTE.ipynb) — extends the waste model to include flood-risk costs and an HTE intervention scenario.
+- [`MESSAGEix_Phase_3_Manual_Dumping_vs_Handshake.ipynb`](MESSAGEix_Phase_3_Manual_Dumping_vs_Handshake.ipynb) — compares the manual-dumping regime with the proposed Drain–Waste Handshake using a flood-risk penalty.
 
-The notebook is supplementary to the report. It contains exploratory and illustrative analyses; its hand-entered trend and scenario values are not a calibrated forecast or a substitute for documented empirical data. The project does not include a calibrated MESSAGEix implementation or validated estimates of avoided flood damages.
+The MESSAGEix notebooks correspond to the report's three modeling phases. They use stylized, assumed inputs to demonstrate scenario mechanisms; they are not calibrated forecasts, spatial simulations of specific garbage locations, or validated estimates of avoided flood damages. The HTE network notebook is a separate qualitative and illustrative analysis.
 
 ## Run the notebook
 
@@ -17,7 +20,9 @@ Use Python 3 with Jupyter installed. From a terminal, install the notebook's Pyt
 python -m pip install jupyter matplotlib networkx numpy pandas seaborn
 ```
 
-Then start Jupyter in this repository, open `HTE_network_khi.ipynb`, and run the cells in order. The notebook builds its network inputs in code and displays its charts inline. One analysis cell also writes a `centrality_table.csv` file to the current working directory.
+Then start Jupyter in this repository and open `HTE_network_khi.ipynb`. Run the cells in order; the notebook builds its network inputs in code and displays its charts inline. It writes `centrality_table.csv` and `hte_matrix_cropped.png` to the current working directory.
+
+The three scenario notebooks additionally require `message_ix` and `ixmp`, plus a configured MESSAGEix platform/backend and solver. Those requirements depend on the local MESSAGEix installation; the notebooks' assumed parameters and scenario definitions are documented in their code.
 
 ## Authors
 
