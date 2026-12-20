@@ -1,0 +1,7 @@
+# Local ixmp/HSQLDB scenario databases
+Project_DB/
+
+# Generated notebook outputs
+centrality_table.csv
+hte_matrix_cropped.png
+Figure_Attempt2_HTE_RiskModel.png
